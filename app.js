@@ -1,5 +1,5 @@
-// ATENÇÃO: arquivo criado intencionalmente para o lab
-const API_KEY = "sk-12345-SUPER-SECRETA-99";
+// app.js corrigido — mas o histórico ainda guarda o segredo
+const API_KEY = process.env.API_KEY;
 
 async function fetchData() {
   const response = await fetch("https://api.example.com/data", {
