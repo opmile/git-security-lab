@@ -24,6 +24,8 @@ Esse tipo de conhecimento costuma ser adquirido por acidente: em ambiente de tra
 
 **Aprendizado colateral inevitável.** Ao praticar os cenários, você vai esbarrar em conceitos adjacentes: `git stash`, flags como `--amend` e `--no-edit`, o editor vim no rebase interativo, a notação `HEAD~N`. Cada lacuna que aparece é preenchida no contexto em que faz sentido.
 
+**Questione tudo.** Fez merda? Pergunta por quê. Que comando é esse? Pra que serve essa flag? Aqui é espaço seguro pra isso. O lab foi construído com poucos fluxos — apenas executá-los te entrega uma fração do que você poderia aprender. O ganho real está em usar e abusar das perguntas.
+
 ## Pré-requisitos
 
 - Git instalado
@@ -97,6 +99,10 @@ Este lab foi construído para ser reproduzível e extensível. Se você quer con
 - Integração com ferramentas de scanning (GitGuardian, Trufflehog)
 
 **Adapte para seu time.** Se você lidera um time ou mentora outros devs, fork o lab e adapte os cenários para o contexto do seu projeto. A sequência de skills funciona como roteiro pronto para sessões de estudo em grupo.
+
+## Próximos passos
+
+Este lab ainda tem espaço para evoluir: adicionar mais contexto às skills para forçar questionamentos no usuário final, ou construir um repositório raiz que englobe múltiplos labs com esse mesmo propósito de aprendizado prático.
 
 ## Licença
 
