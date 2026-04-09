@@ -81,6 +81,7 @@ O diretório `doc/` contém notas técnicas escritas durante a execução do lab
 | 010 | Quando `git filter-repo` é necessário |
 | 011 | Git cherry-pick para mover commits entre branches |
 | 012 | Resumo do lab e aprendizados principais |
+| 013 | Enquadramento de risco: local vs remoto |
 
 Caso queira adicionar mais notas ao seu repo, se lembre de adicionar `doc/` ao `.gitignore` para evitar problemas no trabalho com as branches. 
 
